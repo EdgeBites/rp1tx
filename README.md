@@ -1,7 +1,7 @@
 # rp1tx
 
 `rp1tx` is a Raspberry Pi 5 / RP1 PIO HF transmitter in the spirit of
-[rpitx2](https://github.com/KubaPro010/rpitx2). It uses the RP1 PIO block
+[rpitx](https://github.com/F5OEO/rpitx). It uses the RP1 PIO block
 through the kernel `rp1-pio` driver (`/dev/pio0`), not the BCM283x
 clock/PWM/DMA path, so it targets the Pi 5 specifically.
 
