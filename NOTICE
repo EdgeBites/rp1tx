@@ -1,0 +1,23 @@
+rp1tx
+Copyright (C) 2026 EdgeBites and contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This project is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version.
+
+This project is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License for more details. The full text is in LICENSE.
+
+Third-party and inspiration notices
+-----------------------------------
+
+- The SSB DSP approach is inspired by rpitx2 (GPL-3.0) and its ssb_gen
+  code (Simplified BSD License, Copyright 2014 F4GKR Sylvain AZARIAN).
+  rp1tx uses its own Hilbert/polar/sigma-delta implementation.
+
+- tools/rpptx2/voxdsp.py contains shared frame/CRC helpers derived from
+  the RP2350 rpptx2 project. See tools/rpptx2/README.md for provenance.

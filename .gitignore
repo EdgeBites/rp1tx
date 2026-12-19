@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+rp1tx
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local captures and generated waveforms
+*.wav
+*.iq
+*.f32
+*.cf32
+*.cf32.zst
+*.zst
+
+# Accidental output from a bad --help invocation
+--help
