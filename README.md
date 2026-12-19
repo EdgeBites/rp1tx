@@ -5,6 +5,9 @@
 through the kernel `rp1-pio` driver (`/dev/pio0`), not the BCM283x
 clock/PWM/DMA path, so it targets the Pi 5 specifically.
 
+> **Warning:** Experimental, not designed for antenna use! Before any OTA
+> attempt, use a tight BPF on the output pin!
+
 It provides:
 
 - Continuous PIO-carrier VFO output.
